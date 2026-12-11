@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "roles": {
+    "execution": {
+      "model": "inherit",
+      "reasoning_effort": "inherit"
+    },
+    "review": {
+      "model": "inherit",
+      "reasoning_effort": "inherit"
+    }
+  },
+  "reconfirm_after_days": null,
+  "last_confirmed_at": null
+}

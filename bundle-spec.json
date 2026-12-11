@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "unified": { "version": "v2.0.0", "date": "2026-12-12" },
+  "composition": "운영 가이드 v2.0.0 · 수행 정책 v1.10.0 · 행동 규칙 v1.4.0 · 코드 작업 정책 v1.0.1 · 관리 스킬 v1.9.0",
+  "skillsLine": "Claude assign-roles v1.5.0·init-sessions v1.3.0 / Codex assign-roles v1.1.0·init-sessions v1.0.0",
+  "files": [
+    { "source": "policy/rules.md", "target": "Docs/AI/policy/rules.md" },
+    { "source": "policy/guide-session.md", "target": "Docs/AI/policy/guide-session.md" },
+    { "source": "policy/guide-setup.md", "target": "Docs/AI/policy/guide-setup.md" },
+    { "source": "policy/policy-core.md", "target": "Docs/AI/policy/policy-core.md" },
+    { "source": "policy/policy-forms.md", "target": "Docs/AI/policy/policy-forms.md" },
+    { "source": "policy/policy-code.md", "target": "Docs/AI/policy/policy-code.md" }
+  ],
+  "skills": [
+    { "source": "skills/claude/assign-roles", "target": ".claude/skills/assign-roles" },
+    { "source": "skills/claude/init-sessions", "target": ".claude/skills/init-sessions" },
+    { "source": "skills/codex/assign-roles", "target": ".agents/skills/assign-roles" },
+    { "source": "skills/codex/init-sessions", "target": ".agents/skills/init-sessions" }
+  ],
+  "tool": { "source": "tools/policy-sync.ps1", "target": "Docs/AI/policy-sync.ps1" },
+  "blocks": [
+    { "target": "AGENTS.md", "source": "entry/AGENTS.block.md" },
+    { "target": "CLAUDE.md", "source": "entry/CLAUDE.block.md" },
+    { "target": "Docs/AI/POLICY_VERSION.md", "source": "entry/POLICY_VERSION.block.md" }
+  ],
+  "createIfMissing": [
+    {
+      "path": "Docs/AI/codex-user-settings.json",
+      "from": ".agents/skills/assign-roles/assets/codex-user-settings.example.json",
+      "gitignore": "Docs/AI/codex-user-settings.json",
+      "gitignoreComment": "# Codex 개인 모델·추론 설정"
+    }
+  ],
+  "migrations": [
+    { "version": "v1.12.0", "source": "migrations/v1.12.0.md" },
+    { "version": "v1.13.0", "source": "migrations/v1.13.0.md" },
+    { "version": "v2.0.0", "source": "migrations/v2.0.0.md" }
+  ]
+}
